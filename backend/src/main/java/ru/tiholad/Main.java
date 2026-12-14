@@ -28,7 +28,9 @@ public final class Main {
         }
         Warehouse warehouse = new Warehouse(database, JSON);
         // Один локальный сервер отдаёт файлы сайта и обрабатывает запросы к API.
-        HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", port), 0);
+        String renderHost = System.getenv("RENDER_EXTERNAL_HOSTNAME");
+        String bindHost = renderHost == null || renderHost.isBlank() ? "127.0.0.1" : "0.0.0.0";
+        HttpServer server = HttpServer.create(new InetSocketAddress(bindHost, port), 0);
         server.createContext("/", new WarehouseController(warehouse, JSON));
         server.start();
 

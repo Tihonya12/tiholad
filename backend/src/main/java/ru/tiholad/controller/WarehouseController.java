@@ -27,6 +27,7 @@ public final class WarehouseController implements HttpHandler {
 
     private final Warehouse warehouse;
     private final ObjectMapper json;
+    private final String renderHost = System.getenv("RENDER_EXTERNAL_HOSTNAME");
 
     public WarehouseController(Warehouse warehouse, ObjectMapper json) {
         this.warehouse = warehouse;
@@ -46,8 +47,10 @@ public final class WarehouseController implements HttpHandler {
             try {
                 int port = exchange.getLocalAddress().getPort();
                 String host = exchange.getRequestHeaders().getFirst("Host");
-                if (!Objects.equals(host, "127.0.0.1:" + port) && !Objects.equals(host, "localhost:" + port)) {
-                    throw new Problem(403, "Этот сайт доступен только на локальном адресе.");
+                boolean localHost = Objects.equals(host, "127.0.0.1:" + port)
+                        || Objects.equals(host, "localhost:" + port);
+                if (!localHost && !isRenderHost(host)) {
+                    throw new Problem(403, "Этот адрес не настроен для приложения.");
                 }
                 exchange.getResponseHeaders().set("X-Content-Type-Options", "nosniff");
                 exchange.getResponseHeaders().set("Referrer-Policy", "no-referrer");
@@ -82,10 +85,15 @@ public final class WarehouseController implements HttpHandler {
         }
     }
 
+    private boolean isRenderHost(String host) {
+        return renderHost != null && !renderHost.isBlank() && renderHost.equalsIgnoreCase(host);
+    }
+
     private void handleMutation(HttpExchange exchange, String host, String operation) throws IOException, SQLException {
         var request = exchange.getRequestHeaders();
         String origin = request.getFirst("Origin");
-        if (origin != null && !origin.equals("http://" + host)) {
+        String expectedOrigin = isRenderHost(host) ? "https://" + renderHost : "http://" + host;
+        if (origin != null && !origin.equals(expectedOrigin)) {
             throw new Problem(403, "Операция доступна только из приложения.");
         }
         String media = request.getFirst("Content-Type");
