@@ -1,0 +1,129 @@
+/* Карточки в боковой колонке */
+.rail {
+  display: grid;
+  gap: 15px;
+}
+.feature {
+  border-radius: 16px;
+  background: #4b200f;
+  color: #fff4e3;
+  overflow: hidden;
+}
+.feature-img {
+  background: #aa8059;
+  aspect-ratio: 4/3;
+  position: relative;
+  overflow: hidden;
+}
+.feature-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 51%;
+}
+.feature-tag {
+  position: absolute;
+  top: 15px;
+  left: 17px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: 20px;
+  color: #fff8e9;
+  background: #783c29;
+  font-size: 11px;
+  font-weight: 600;
+}
+.feature-tag .icon {
+  width: 14px;
+  height: 14px;
+}
+.feature-copy {
+  padding: 17px 22px 18px;
+}
+.feature-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.feature-title h2 {
+  font-size: 34px;
+}
+.feature-title small {
+  color: #ebd3b2;
+  font-size: 12px;
+}
+.feature-copy p {
+  color: #f2dfc9;
+  font-size: 13px;
+  margin: 6px 0 15px;
+}
+.light-link,
+.text-link {
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  color: inherit;
+}
+.light-link {
+  color: #ffebcc;
+}
+.light-link:hover,
+.text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.light-link .icon,
+.text-link .icon {
+  width: 15px;
+  height: 15px;
+}
+.aside-card {
+  padding: 18px 20px;
+}
+.aside-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 15px;
+}
+.aside-head .icon {
+  color: #89654a;
+}
+.aside-head h2 {
+  font-size: 22px;
+}
+.buy-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.journal {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  padding: 15px 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.journal span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.journal:hover {
+  background: #fcf1e3;
+}

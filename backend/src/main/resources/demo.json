@@ -1,0 +1,385 @@
+{
+  "products": [
+    {
+      "id": 0,
+      "name": "Молоко",
+      "unit": "мл",
+      "zone": "Холодильник",
+      "icon": "milk",
+      "minimum": 1000
+    },
+    {
+      "id": 1,
+      "name": "Кофе в зёрнах",
+      "unit": "г",
+      "zone": "Сухой склад",
+      "icon": "coffee",
+      "minimum": 500
+    },
+    {
+      "id": 2,
+      "name": "Какао-порошок",
+      "unit": "г",
+      "zone": "Сухой склад",
+      "icon": "cocoa",
+      "minimum": 200
+    },
+    {
+      "id": 3,
+      "name": "Сахар",
+      "unit": "г",
+      "zone": "Сухой склад",
+      "icon": "sugar",
+      "minimum": 300
+    },
+    {
+      "id": 4,
+      "name": "Вода фильтрованная",
+      "unit": "мл",
+      "zone": "Бар",
+      "icon": "water",
+      "minimum": 4000
+    },
+    {
+      "id": 5,
+      "name": "Сливки 10%",
+      "unit": "мл",
+      "zone": "Холодильник",
+      "icon": "cream",
+      "minimum": 500
+    },
+    {
+      "id": 6,
+      "name": "Ванильный сахар",
+      "unit": "г",
+      "zone": "Сухой склад",
+      "icon": "sugar",
+      "minimum": 100
+    },
+    {
+      "id": 7,
+      "name": "Чай чёрный листовой",
+      "unit": "г",
+      "zone": "Сухой склад",
+      "icon": "tea",
+      "minimum": 100
+    },
+    {
+      "id": 8,
+      "name": "Чай зелёный листовой",
+      "unit": "г",
+      "zone": "Сухой склад",
+      "icon": "tea",
+      "minimum": 80
+    },
+    {
+      "id": 9,
+      "name": "Мёд",
+      "unit": "г",
+      "zone": "Сухой склад",
+      "icon": "honey",
+      "minimum": 250
+    },
+    {
+      "id": 10,
+      "name": "Лимон",
+      "unit": "г",
+      "zone": "Холодильник",
+      "icon": "lemon",
+      "minimum": 150
+    }
+  ],
+  "drinks": [
+    {
+      "id": 0,
+      "name": "Эспрессо",
+      "category": "Кофе",
+      "volume": 40,
+      "recipe": [
+        {
+          "productId": 1,
+          "quantity": 18
+        },
+        {
+          "productId": 4,
+          "quantity": 70
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Американо",
+      "category": "Кофе",
+      "volume": 160,
+      "recipe": [
+        {
+          "productId": 1,
+          "quantity": 18
+        },
+        {
+          "productId": 4,
+          "quantity": 190
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Капучино",
+      "category": "Кофе",
+      "volume": 190,
+      "recipe": [
+        {
+          "productId": 1,
+          "quantity": 18
+        },
+        {
+          "productId": 4,
+          "quantity": 70
+        },
+        {
+          "productId": 0,
+          "quantity": 150
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Латте",
+      "category": "Кофе",
+      "volume": 260,
+      "recipe": [
+        {
+          "productId": 1,
+          "quantity": 18
+        },
+        {
+          "productId": 4,
+          "quantity": 70
+        },
+        {
+          "productId": 0,
+          "quantity": 220
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Ванильный раф",
+      "category": "Кофе",
+      "volume": 200,
+      "recipe": [
+        {
+          "productId": 1,
+          "quantity": 18
+        },
+        {
+          "productId": 4,
+          "quantity": 70
+        },
+        {
+          "productId": 5,
+          "quantity": 150
+        },
+        {
+          "productId": 6,
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Мокка",
+      "category": "Кофе",
+      "volume": 200,
+      "recipe": [
+        {
+          "productId": 1,
+          "quantity": 18
+        },
+        {
+          "productId": 4,
+          "quantity": 70
+        },
+        {
+          "productId": 0,
+          "quantity": 160
+        },
+        {
+          "productId": 2,
+          "quantity": 12
+        },
+        {
+          "productId": 3,
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Какао",
+      "category": "Какао",
+      "volume": 250,
+      "recipe": [
+        {
+          "productId": 0,
+          "quantity": 250
+        },
+        {
+          "productId": 2,
+          "quantity": 20
+        },
+        {
+          "productId": 3,
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Чёрный чай",
+      "category": "Чай",
+      "volume": 250,
+      "recipe": [
+        {
+          "productId": 7,
+          "quantity": 4
+        },
+        {
+          "productId": 4,
+          "quantity": 250
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Зелёный чай",
+      "category": "Чай",
+      "volume": 250,
+      "recipe": [
+        {
+          "productId": 8,
+          "quantity": 4
+        },
+        {
+          "productId": 4,
+          "quantity": 250
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Чай с лимоном и мёдом",
+      "category": "Чай",
+      "volume": 250,
+      "recipe": [
+        {
+          "productId": 7,
+          "quantity": 4
+        },
+        {
+          "productId": 4,
+          "quantity": 250
+        },
+        {
+          "productId": 9,
+          "quantity": 15
+        },
+        {
+          "productId": 10,
+          "quantity": 10
+        }
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "number": "П-100",
+      "dayOffset": -35,
+      "batches": [
+        {
+          "productId": 3,
+          "quantity": 40,
+          "expiryOffset": -2
+        }
+      ]
+    },
+    {
+      "number": "Д-99",
+      "dayOffset": -4,
+      "batches": [
+        {
+          "productId": 1,
+          "quantity": 600,
+          "expiryOffset": 89
+        },
+        {
+          "productId": 2,
+          "quantity": 300,
+          "expiryOffset": 93
+        },
+        {
+          "productId": 3,
+          "quantity": 180,
+          "expiryOffset": 141
+        },
+        {
+          "productId": 6,
+          "quantity": 150,
+          "expiryOffset": 178
+        },
+        {
+          "productId": 7,
+          "quantity": 120,
+          "expiryOffset": 149
+        },
+        {
+          "productId": 8,
+          "quantity": 100,
+          "expiryOffset": 150
+        },
+        {
+          "productId": 9,
+          "quantity": 350,
+          "expiryOffset": 273
+        }
+      ]
+    },
+    {
+      "number": "П-101",
+      "dayOffset": -3,
+      "batches": [
+        {
+          "productId": 0,
+          "quantity": 250,
+          "expiryOffset": 1
+        },
+        {
+          "productId": 10,
+          "quantity": 240,
+          "expiryOffset": 8
+        }
+      ]
+    },
+    {
+      "number": "П-102",
+      "dayOffset": -1,
+      "batches": [
+        {
+          "productId": 0,
+          "quantity": 450,
+          "expiryOffset": 7
+        },
+        {
+          "productId": 4,
+          "quantity": 6000,
+          "expiryOffset": 5
+        },
+        {
+          "productId": 5,
+          "quantity": 600,
+          "expiryOffset": 7
+        }
+      ]
+    }
+  ]
+}

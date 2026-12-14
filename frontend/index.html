@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fbf4e9" />
+    <title>Тихолад — учёт кофейни</title>
+    <link rel="stylesheet" href="src/app/styles/index.css" />
+    <link rel="stylesheet" href="src/widgets/app-layout/AppLayout.css" />
+    <link rel="stylesheet" href="src/pages/inventory/InventoryPage.css" />
+    <link rel="stylesheet" href="src/widgets/app-layout/Sidebar.css" />
+    <link rel="stylesheet" href="src/shared/ui/controls.css" />
+    <link rel="stylesheet" href="src/features/add-delivery/AddDeliveryForm.css" />
+    <link rel="stylesheet" href="src/pages/orders/OrdersPage.css" />
+    <link rel="stylesheet" href="src/app/styles/responsive.css" />
+  </head>
+  <body>
+    <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs id="defs"></defs>
+    </svg>
+    <header>
+      <div class="top wrap">
+        <a class="brand" href="#stock" aria-label="Тихолад — склад">
+          <img src="src/shared/assets/tiholad-logo.png" width="648" height="216" alt="Тихолад, кофейня" />
+        </a>
+        <nav aria-label="Разделы"></nav>
+        <div class="top-side">
+          <span class="role">Бариста</span>
+          <button class="notify" aria-label="Уведомления о партиях"></button>
+        </div>
+      </div>
+    </header>
+    <!-- Функция render() из app.js выводит сюда выбранный раздел без перезагрузки страницы. -->
+    <main class="wrap" id="app"></main>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <div class="panel-head">
+        <h2 id="modal-title"></h2>
+        <button class="ghost" aria-label="Закрыть" id="close"></button>
+      </div>
+      <div id="modal-body"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status"></div>
+    <script defer src="src/shared/utils/format.js"></script>
+    <script defer src="src/shared/ui/Icons.js"></script>
+    <script defer src="src/shared/ui/controls.js"></script>
+    <script defer src="src/shared/utils/router.js"></script>
+    <script defer src="src/entities/product/warehouse.js"></script>
+    <script defer src="src/entities/product/expiry.js"></script>
+    <script defer src="src/entities/dish/drink.js"></script>
+    <script defer src="src/entities/order/cart.js"></script>
+    <script defer src="src/shared/api/operations.js"></script>
+    <script defer src="src/features/inventory-filter/InventoryFilters.js"></script>
+    <script defer src="src/features/add-delivery/AddDeliveryForm.js"></script>
+    <script defer src="src/features/write-off/writeOff.js"></script>
+    <script defer src="src/widgets/app-layout/AppLayout.js"></script>
+    <script defer src="src/pages/inventory/InventoryPage.js"></script>
+    <script defer src="src/pages/expiry/ExpiryPage.js"></script>
+    <script defer src="src/pages/deliveries/DeliveriesPage.js"></script>
+    <script defer src="src/pages/orders/OrdersPage.js"></script>
+    <script defer src="src/app/app.js"></script>
+    <script defer src="src/main.js"></script>
+  </body>
+</html>

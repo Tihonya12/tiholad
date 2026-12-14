@@ -1,0 +1,162 @@
+/* Шапка и навигация */
+header {
+  background: #fff9ef;
+  border-bottom: 1px solid #e3d1ba;
+}
+.top {
+  min-height: 77px;
+  display: flex;
+  align-items: center;
+  gap: 46px;
+}
+.brand {
+  display: block;
+  flex: none;
+}
+.brand img {
+  display: block;
+  width: 192px;
+  height: auto;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+}
+nav a {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 11px 17px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+nav a.active {
+  background: #f4e0d1;
+  color: #823c29;
+}
+nav a:not(.active):hover,
+.ghost:hover {
+  background: #f6eadb;
+}
+.top-side {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  min-width: 149px;
+}
+.notify {
+  height: 39px;
+  width: 39px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  position: relative;
+  background: var(--white);
+}
+.notify.has:after {
+  content: '';
+  position: absolute;
+  top: 7px;
+  right: 9px;
+  width: 6px;
+  height: 6px;
+  border: 2px solid var(--white);
+  border-radius: 50%;
+  background: #a24e37;
+}
+.role {
+  font-size: 13px;
+  font-weight: 600;
+  color: #755c4d;
+}
+main {
+  padding-bottom: 36px;
+}
+.headline {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 18px;
+  margin: 31px 0 24px;
+}
+.date,
+.overline {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.date .icon {
+  width: 16px;
+  height: 16px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+.display {
+  font-family: var(--serif);
+  font-weight: 400;
+}
+h1 {
+  font-size: clamp(38px, 3.8vw, 60px);
+  letter-spacing: -0.052em;
+  line-height: 1.12;
+  margin-top: 8px;
+}
+h2 {
+  font-size: 27px;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+h3 {
+  font-size: 16px;
+}
+.btn {
+  border-radius: 9px;
+  min-height: 41px;
+  padding: 9px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+.primary {
+  background: var(--accent);
+  color: white;
+}
+.primary:hover {
+  background: #803c29;
+}
+.outline {
+  border-color: var(--line);
+  background: var(--white);
+}
+.ghost {
+  padding: 7px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.headline > .btn {
+  margin-bottom: 3px;
+}

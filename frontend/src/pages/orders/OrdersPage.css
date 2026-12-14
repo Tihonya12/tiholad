@@ -1,0 +1,126 @@
+/* Меню и текущий заказ */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+}
+.drink {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 15px;
+  background: #fff9ef;
+}
+.drink-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.drink-illustr {
+  width: 48px;
+  height: 40px;
+}
+.drink h3 {
+  font: normal 22px/1.2 var(--serif);
+  letter-spacing: -0.035em;
+}
+.drink .sub {
+  font-size: 12px;
+  margin-top: 7px;
+  min-height: 35px;
+}
+.drink-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.stepper button {
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  background: var(--white);
+}
+.stepper .icon {
+  width: 13px;
+  height: 13px;
+}
+.stepper strong {
+  font-size: 13px;
+  min-width: 10px;
+  text-align: center;
+}
+.cart {
+  border-top: 4px solid var(--accent);
+}
+.cart .btn {
+  width: 100%;
+  margin-top: 16px;
+}
+.empty {
+  padding: 22px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.footnote {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 12px 0 0;
+}
+.empty-row {
+  text-align: center;
+  padding: 30px !important;
+  color: var(--muted);
+}
+dialog {
+  width: min(420px, calc(100% - 32px));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 23px;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 20px 70px #4b200f29;
+}
+dialog::backdrop {
+  background: #321c148c;
+}
+dialog h2 {
+  font-size: 28px;
+}
+dialog .panel-head {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+dialog p {
+  margin: 10px 0;
+}
+dialog .btn {
+  margin-top: 15px;
+}
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  border: 1px solid #eddcc6;
+  color: #fff;
+  padding: 11px 18px;
+  border-radius: 10px;
+  z-index: 5;
+  box-shadow: 0 4px 18px #4b200f21;
+}
+.toast:empty {
+  display: none;
+}
+.hide {
+  display: none !important;
+}

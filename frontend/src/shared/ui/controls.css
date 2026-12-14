@@ -1,0 +1,33 @@
+.section-pad {
+  padding: 23px 24px;
+}
+.section-pad > .panel-head:last-child {
+  margin-bottom: 0;
+}
+.list-row {
+  padding: 15px 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.list-row > div:first-of-type:not(.tile) {
+  flex: 1;
+}
+.list-row .sub {
+  display: block;
+  margin-top: 3px;
+}
+.list-row .qty {
+  margin-left: auto;
+}
+.push {
+  margin-left: auto;
+}
+.label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #755943;
+  margin-bottom: 6px;
+}

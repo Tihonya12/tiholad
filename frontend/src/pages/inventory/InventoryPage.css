@@ -1,0 +1,355 @@
+/* Сводка остатков и сроков */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 24px;
+}
+.metric {
+  display: flex;
+  text-align: left;
+  align-items: center;
+  min-height: 108px;
+  padding: 18px 22px;
+  gap: 18px;
+  border: 1px solid var(--tborder);
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+  color: var(--tink);
+  background: var(--tbg);
+}
+.metric:hover {
+  filter: brightness(0.982);
+}
+.metric.biscuit {
+  --tbg: #f1e2cd;
+  --tink: #63402b;
+  --tborder: #e4cfb4;
+}
+.metric.gold {
+  --tbg: #faeac3;
+  --tink: #704817;
+  --tborder: #e9d2a3;
+}
+.metric.rose {
+  --tbg: #f5dfd8;
+  --tink: #843933;
+  --tborder: #e7c6bb;
+}
+.metric-number {
+  font: normal 50px/0.98 var(--serif);
+  letter-spacing: -0.065em;
+  font-variant-numeric: lining-nums;
+}
+.metric-text {
+  position: relative;
+  z-index: 1;
+}
+.metric strong,
+.metric small {
+  display: block;
+}
+.metric strong {
+  font-size: 15px;
+  line-height: 1.3;
+}
+.metric small {
+  margin-top: 5px;
+  font-size: 12.5px;
+}
+.art {
+  width: 70px;
+  height: 70px;
+  margin-left: auto;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.88;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.18fr) minmax(270px, 0.94fr);
+  align-items: start;
+  gap: 21px;
+}
+.panel {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  min-width: 0;
+  overflow: hidden;
+}
+.panel-pad {
+  padding: 23px 24px;
+}
+.panel-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+.count {
+  font-size: 12px;
+  line-height: 1;
+  color: #75503a;
+  background: #f3e7d6;
+  border-radius: 7px;
+  padding: 6px 8px;
+  font-weight: 600;
+}
+.sub {
+  color: var(--muted);
+  font-size: 13px;
+}
+.tools {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.field {
+  width: 100%;
+  height: 40px;
+  padding: 8px 11px;
+  background: var(--white);
+  border: 1px solid #d9c6af;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.field::placeholder {
+  color: #806958;
+}
+.search,
+.sel {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.search .icon,
+.sel > .icon:first-child {
+  position: absolute;
+  left: 11px;
+  width: 16px;
+  height: 16px;
+  color: #79604d;
+  pointer-events: none;
+}
+.search input {
+  padding-left: 34px;
+}
+.sel select {
+  appearance: none;
+  padding: 7px 32px 7px 36px;
+  cursor: pointer;
+}
+.sel > .arrow {
+  position: absolute;
+  right: 11px;
+  pointer-events: none;
+  width: 14px;
+  height: 14px;
+}
+.pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 13px;
+}
+.pill {
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  background: transparent;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.pill.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+.pill:not(.active):hover {
+  background: #f7e9d9;
+}
+/* Таблица склада и партии */
+.table-wrap {
+  overflow-x: auto;
+}
+.inv {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.inv th {
+  padding: 9px 10px 9px 0;
+  color: #735a49;
+  background: #f6edde;
+  text-align: left;
+  font-size: 11.5px;
+  font-weight: 600;
+  border-block: 1px solid #ebdecb;
+}
+.inv th:first-child,
+.inv td:first-child {
+  padding-left: 24px;
+}
+.inv td {
+  padding: 10px 10px 10px 0;
+  border-bottom: 1px solid #eddece;
+}
+.inv th:last-child,
+.inv td:last-child {
+  padding-right: 18px;
+}
+.inv .right {
+  text-align: right;
+}
+.inv .st-col {
+  padding-left: 12px;
+}
+.inv tr.item {
+  cursor: pointer;
+}
+.inv tr.item:hover {
+  background: #fcf1e5;
+}
+.pname {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.product-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  font-weight: 600;
+  padding: 0;
+}
+.product-btn:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tile {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  background: var(--tile, #f0e2d0);
+  color: var(--glyph, #805438);
+}
+.tile .icon {
+  height: 19px;
+  width: 19px;
+}
+.tile[data-t='coffee'] {
+  --tile: #eee2d5;
+  --glyph: #815738;
+}
+.tile[data-t='cocoa'] {
+  --tile: #eadccf;
+  --glyph: #795439;
+}
+.tile[data-t='sugar'] {
+  --tile: #f2e9dd;
+  --glyph: #7d604a;
+}
+.tile[data-t='water'] {
+  --tile: #eee8df;
+  --glyph: #796453;
+}
+.tile[data-t='cream'] {
+  --tile: #f3e8cc;
+  --glyph: #795c24;
+}
+.tile[data-t='honey'],
+.tile[data-t='lemon'] {
+  --tile: #f3e8cc;
+  --glyph: #795c24;
+}
+.qty {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.zone {
+  color: #745d4c;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 20px;
+  padding: 4px 8px;
+  font-size: 11px;
+  line-height: 1.3;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.badge:before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.good {
+  color: #65503c;
+  background: #f3eade;
+}
+.soon {
+  color: #795016;
+  background: #faebc8;
+}
+.late {
+  color: #8a3136;
+  background: #f7e1dc;
+}
+.rowchev {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+  color: #8a715f;
+}
+.more-row td {
+  background: #fcf4e8;
+  color: #6c503d;
+  font-size: 12px;
+}
+.batch-line {
+  margin: 4px 0;
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 23px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.pager {
+  display: flex;
+  gap: 6px;
+}
+.pager button,
+.square {
+  width: 30px;
+  height: 30px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--white);
+}
+.pager .icon {
+  width: 14px;
+  height: 14px;
+}
